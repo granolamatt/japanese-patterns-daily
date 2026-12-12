@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Japanese Patterns Daily</title>
+    <link>https://granolamatt.github.io/japanese-patterns-daily/</link>
+    <atom:link href="https://granolamatt.github.io/japanese-patterns-daily/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Japanese sentence patterns, learned in a practice chat and drilled here by ear (early episodes: explained in English as formulas like A wa B desu = A is B), in a short dialogue with slow / normal / repeat drills and a real-Japanese news corner. Works entirely by ear. Voices: VOICEVOX:冥鳴ひまり, VOICEVOX:玄野武宏, Kokoro.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 12 Dec 2026 06:34:10 +0000</lastBuildDate>
+    <itunes:author>Japanese Patterns Daily</itunes:author>
+    <itunes:summary>Japanese sentence patterns, learned in a practice chat and drilled here by ear (early episodes: explained in English as formulas like A wa B desu = A is B), in a short dialogue with slow / normal / repeat drills and a real-Japanese news corner. Works entirely by ear. Voices: VOICEVOX:冥鳴ひまり, VOICEVOX:玄野武宏, Kokoro.</itunes:summary>
+    <itunes:image href="https://granolamatt.github.io/japanese-patterns-daily/cover.png"/>
+    <image><url>https://granolamatt.github.io/japanese-patterns-daily/cover.png</url><title>Japanese Patterns Daily</title><link>https://granolamatt.github.io/japanese-patterns-daily/</link></image>
+    <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>#25 どようびの ばんごはん — Review: Talking About a Restaurant Visit</title>
+      <description>Pattern: AにBに来ました。Cかったです。 (A ni B ni kimashita. C-katta desu.) = I came to B at A. It was C.
+Topic: at a restaurant
+Tip: Don&#x27;t put {でした} after an い-adjective. The adjective itself changes: {おいしい} becomes {おいしかった}, and then you add {です}. Keep {でした} for nouns and な-adjectives, as in {ひまでした}.
+Real Japanese (TV travel presenter): 土曜日に京都に来ました。朝は寒かったです。 = I came to Kyoto on Saturday. The morning was cold.</description>
+      <itunes:summary>Pattern: AにBに来ました。Cかったです。 (A ni B ni kimashita. C-katta desu.) = I came to B at A. It was C.
+Topic: at a restaurant
+Tip: Don&#x27;t put {でした} after an い-adjective. The adjective itself changes: {おいしい} becomes {おいしかった}, and then you add {です}. Keep {でした} for nouns and な-adjectives, as in {ひまでした}.
+Real Japanese (TV travel presenter): 土曜日に京都に来ました。朝は寒かったです。 = I came to Kyoto on Saturday. The morning was cold.</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-12_ep025.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-12_ep025.mp3" length="5020894" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-12-25</guid>
+      <pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>638</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#24 だれの かさですか — Whose Umbrella Is That? (Review)</title>
+      <description>Pattern: （この）A は／も B です（か） ((kono) A wa / mo B desu (ka)) = (This) A is / A is also B (?)
+Topic: a café and a lost umbrella
+Tip: この always needs a noun right after it (このかさ). If there&#x27;s no noun, use これ. And も replaces は, so never say はも. Put も after the whole topic: けんのコーヒーも.
+Real Japanese (TV weather report): このあとは、おおさかもあめです。 = Later on, it will rain in Osaka too.
+New words: ここ (here), その (that (+ noun, near you))</description>
+      <itunes:summary>Pattern: （この）A は／も B です（か） ((kono) A wa / mo B desu (ka)) = (This) A is / A is also B (?)
+Topic: a café and a lost umbrella
+Tip: この always needs a noun right after it (このかさ). If there&#x27;s no noun, use これ. And も replaces は, so never say はも. Put も after the whole topic: けんのコーヒーも.
+Real Japanese (TV weather report): このあとは、おおさかもあめです。 = Later on, it will rain in Osaka too.
+New words: ここ (here), その (that (+ noun, near you))</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-11_ep024.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-11_ep024.mp3" length="4943310" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-11-24</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>654</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#23 シャツと かさ — Review: This shirt, that umbrella, and &quot;too&quot;</title>
+      <description>Pattern: AはBです（か）／AもBです（か） (A wa B desu (ka) / A mo B desu (ka)) = A is B (?) / A is B too (?)
+Topic: shopping for a shirt and an umbrella
+Tip: これ is a complete word and stands alone; この is only half a word and must have a noun right after it (このシャツ, このかさ). Say これはかわいいです or このシャツはかわいいです, never このはかわいいです. Also, も replaces は: say これも, never これはも.
+Real Japanese (supermarket store announcement): ほんじつ、このパンも100えんです。 = Today, this bread is 100 yen too.</description>
+      <itunes:summary>Pattern: AはBです（か）／AもBです（か） (A wa B desu (ka) / A mo B desu (ka)) = A is B (?) / A is B too (?)
+Topic: shopping for a shirt and an umbrella
+Tip: これ is a complete word and stands alone; この is only half a word and must have a noun right after it (このシャツ, このかさ). Say これはかわいいです or このシャツはかわいいです, never このはかわいいです. Also, も replaces は: say これも, never これはも.
+Real Japanese (supermarket store announcement): ほんじつ、このパンも100えんです。 = Today, this bread is 100 yen too.</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-10_ep023.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-10_ep023.mp3" length="4579795" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-10-23</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>618</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#22 カフェの かさ — The Umbrella at the Café</title>
+      <description>Pattern: Aは だれの Bですか (A wa dare no B desu ka) = Whose B is A?
+Topic: a forgotten umbrella at the café
+Tip: Don&#x27;t put だれ first the way English puts &quot;whose&quot; first. In Japanese the owner always comes before の, so だれ goes in that same spot: だれの かさですか. Memory trick: ask in the answer&#x27;s seat. Swap だれ for a name and the question turns into the answer: けんの かさです.
+Real Japanese (store lost-and-found announcement): この かさは どなたの ものですか。 = Whose is this umbrella? (literally: This umbrella is whose thing?)
+New words: なまえ (name)</description>
+      <itunes:summary>Pattern: Aは だれの Bですか (A wa dare no B desu ka) = Whose B is A?
+Topic: a forgotten umbrella at the café
+Tip: Don&#x27;t put だれ first the way English puts &quot;whose&quot; first. In Japanese the owner always comes before の, so だれ goes in that same spot: だれの かさですか. Memory trick: ask in the answer&#x27;s seat. Swap だれ for a name and the question turns into the answer: けんの かさです.
+Real Japanese (store lost-and-found announcement): この かさは どなたの ものですか。 = Whose is this umbrella? (literally: This umbrella is whose thing?)
+New words: なまえ (name)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-09_ep022.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-09_ep022.mp3" length="4673615" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-09-22</guid>
+      <pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>611</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#21 むかし の 私 — Back Then: Talking About Your Past</title>
+      <description>Pattern: Aかったです／Bでした (A-katta desu / B deshita) = It was A / It was B
+Topic: self-introductions
+Tip: Never say おいしいでした. An い-adjective carries its own past: drop the い and add かったです (おいしかったです). The one odd case is いい (good), which becomes よかったです. Only な-adjectives and nouns take でした.
+Real Japanese (TV weather report): きのうのとうきょうは、とてもさむかったです。 = Yesterday, Tokyo was very cold.
+New words: むかし (long ago / in the past / before), だいがく (university), ひま (free (not busy) — な-adjective)</description>
+      <itunes:summary>Pattern: Aかったです／Bでした (A-katta desu / B deshita) = It was A / It was B
+Topic: self-introductions
+Tip: Never say おいしいでした. An い-adjective carries its own past: drop the い and add かったです (おいしかったです). The one odd case is いい (good), which becomes よかったです. Only な-adjectives and nouns take でした.
+Real Japanese (TV weather report): きのうのとうきょうは、とてもさむかったです。 = Yesterday, Tokyo was very cold.
+New words: むかし (long ago / in the past / before), だいがく (university), ひま (free (not busy) — な-adjective)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-08_ep021.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-08_ep021.mp3" length="5191767" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-08-21</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>647</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#20 きのう かさを かいました — Yesterday I Bought an Umbrella</title>
+      <description>Pattern: きのう Aを Vました ／ きのう Aを Vませんでした (kinou A o V-mashita / kinou A o V-masen deshita) = Yesterday I V-ed A / Yesterday I didn&#x27;t V A
+Topic: the weather today
+Tip: The past lives in the last sound: listen for &#x27;shita&#x27; at the end. ます becomes ました (did), and ません gets でした added to become ませんでした (didn&#x27;t). A common mistake is saying きのう with a present ます ending. If it happened yesterday, the verb ending has to change too.
+Real Japanese (evening news line): きのう、とうきょうで たくさんの ひとが はなびを みました。 = Yesterday, in Tokyo, lots of people watched fireworks.
+New words: きのう (yesterday), かいました (bought (polite past)), かいませんでした (didn&#x27;t buy (polite past negative)), 帰りました (went home (polite past)), のみました (drank (polite past)), ありませんでした (there wasn&#x27;t / there weren&#x27;t)</description>
+      <itunes:summary>Pattern: きのう Aを Vました ／ きのう Aを Vませんでした (kinou A o V-mashita / kinou A o V-masen deshita) = Yesterday I V-ed A / Yesterday I didn&#x27;t V A
+Topic: the weather today
+Tip: The past lives in the last sound: listen for &#x27;shita&#x27; at the end. ます becomes ました (did), and ません gets でした added to become ませんでした (didn&#x27;t). A common mistake is saying きのう with a present ます ending. If it happened yesterday, the verb ending has to change too.
+Real Japanese (evening news line): きのう、とうきょうで たくさんの ひとが はなびを みました。 = Yesterday, in Tokyo, lots of people watched fireworks.
+New words: きのう (yesterday), かいました (bought (polite past)), かいませんでした (didn&#x27;t buy (polite past negative)), 帰りました (went home (polite past)), のみました (drank (polite past)), ありませんでした (there wasn&#x27;t / there weren&#x27;t)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-07_ep020.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-07_ep020.mp3" length="5257923" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-07-20</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>647</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#19 何時に 行きますか — What Time Do You Go? — Time + に at the Café</title>
+      <description>Pattern: AにBます (A ni B-masu) = I B at A (or on A)
+Topic: ordering coffee at a café
+Tip: With clock times and days of the week, use に: しちじに, どようびに. With words that are relative to today, skip it: きょう, あした, いま. Memory trick: if it has a number or a day name, use に. If it&#x27;s relative to today, leave it out.
+Real Japanese (train station announcement): つぎのでんしゃは、はちじにきます。 = The next train will arrive at eight o&#x27;clock.
+New words: カフェ (café), ラテ (latte), くじ (nine o&#x27;clock)</description>
+      <itunes:summary>Pattern: AにBます (A ni B-masu) = I B at A (or on A)
+Topic: ordering coffee at a café
+Tip: With clock times and days of the week, use に: しちじに, どようびに. With words that are relative to today, skip it: きょう, あした, いま. Memory trick: if it has a number or a day name, use に. If it&#x27;s relative to today, leave it out.
+Real Japanese (train station announcement): つぎのでんしゃは、はちじにきます。 = The next train will arrive at eight o&#x27;clock.
+New words: カフェ (café), ラテ (latte), くじ (nine o&#x27;clock)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-06_ep019.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-06_ep019.mp3" length="4755370" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-06-19</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>587</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#18 ふゆの やすみ — Winter Break Plans: Where Do You Do Things?</title>
+      <description>Pattern: AでBをVます (A de B o V-masu) = I V B at A (I do something to B at place A)
+Topic: seasons and holidays
+Tip: Don&#x27;t mix up で and に. Use で for the place where you DO something (うみでおちゃをのみます: I drink tea at the beach). Use に for where you GO or where something just IS (うみに行きます: I go to the beach). Memory trick: if something happens there, use で.
+Real Japanese (TV travel program presenter): きょうは北海道でおいしいさかなをたべます。 = Today, we&#x27;re eating delicious fish in Hokkaido.
+New words: ふゆ (winter), なつ (summer), さむい (cold (weather)), おしょうがつ (New Year (holiday)), おもち (rice cakes (mochi)), うみ (sea / beach)</description>
+      <itunes:summary>Pattern: AでBをVます (A de B o V-masu) = I V B at A (I do something to B at place A)
+Topic: seasons and holidays
+Tip: Don&#x27;t mix up で and に. Use で for the place where you DO something (うみでおちゃをのみます: I drink tea at the beach). Use に for where you GO or where something just IS (うみに行きます: I go to the beach). Memory trick: if something happens there, use で.
+Real Japanese (TV travel program presenter): きょうは北海道でおいしいさかなをたべます。 = Today, we&#x27;re eating delicious fish in Hokkaido.
+New words: ふゆ (winter), なつ (summer), さむい (cold (weather)), おしょうがつ (New Year (holiday)), おもち (rice cakes (mochi)), うみ (sea / beach)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-05_ep018.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-05_ep018.mp3" length="5177436" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-05-18</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>634</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#17 スーパーに 行きます — Going to the Supermarket</title>
+      <description>Pattern: AにB（行きます／来ます／帰ります） (A ni B (ikimasu / kimasu / kaerimasu)) = B (go / come / go home) to A
+Topic: at the supermarket
+Tip: Don&#x27;t put を after the place. を marks the thing you act on (やさいを かいます). A destination always gets に, the arrow that points where you&#x27;re going: スーパーに 行きます, not スーパーを 行きます.
+Real Japanese (TV news weather report): あした、たいふうが きゅうしゅうに 来ます。 = Tomorrow, a typhoon will come to Kyushu.
+New words: スーパー (supermarket), 行きます (go (polite)), 来ます (come (polite)), 帰ります (go home / return (polite)), うち (home, house), かいます (buy (polite))</description>
+      <itunes:summary>Pattern: AにB（行きます／来ます／帰ります） (A ni B (ikimasu / kimasu / kaerimasu)) = B (go / come / go home) to A
+Topic: at the supermarket
+Tip: Don&#x27;t put を after the place. を marks the thing you act on (やさいを かいます). A destination always gets に, the arrow that points where you&#x27;re going: スーパーに 行きます, not スーパーを 行きます.
+Real Japanese (TV news weather report): あした、たいふうが きゅうしゅうに 来ます。 = Tomorrow, a typhoon will come to Kyushu.
+New words: スーパー (supermarket), 行きます (go (polite)), 来ます (come (polite)), 帰ります (go home / return (polite)), うち (home, house), かいます (buy (polite))</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-04_ep017.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-04_ep017.mp3" length="5266742" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-04-17</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>652</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#16 今 何時 ですか — What Time Is It? — Saying &quot;I Don&#x27;t…&quot; Politely</title>
+      <description>Pattern: AをVません (A o V-masen) = I don&#x27;t V A
+Topic: what time is it / schedules
+Tip: ます = yes, ません = no. Verbs take ません, not じゃないです (that one is for nouns). And because the verb comes last, the &quot;no&quot; is the very last sound, so listen all the way to the end.
+Real Japanese (TV news report on a survey): 若い人の三割は、朝ごはんを食べません。 = Thirty percent of young people don&#x27;t eat breakfast.
+New words: 今 (now), 何時 (what time), しちじ (seven o&#x27;clock), はちじ (eight o&#x27;clock), じかん (time), あさ (morning)</description>
+      <itunes:summary>Pattern: AをVません (A o V-masen) = I don&#x27;t V A
+Topic: what time is it / schedules
+Tip: ます = yes, ません = no. Verbs take ません, not じゃないです (that one is for nouns). And because the verb comes last, the &quot;no&quot; is the very last sound, so listen all the way to the end.
+Real Japanese (TV news report on a survey): 若い人の三割は、朝ごはんを食べません。 = Thirty percent of young people don&#x27;t eat breakfast.
+New words: 今 (now), 何時 (what time), しちじ (seven o&#x27;clock), はちじ (eight o&#x27;clock), じかん (time), あさ (morning)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-03_ep016.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-03_ep016.mp3" length="4705492" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-03-16</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>581</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#15 えいがを みますか — Let&#x27;s See a Movie Together</title>
+      <description>Pattern: AはBをCます (A wa B o C-masu) = A Cs B (A does the action C to the thing B)
+Topic: inviting a friend out
+Tip: The verb always comes LAST, like です. English says &quot;I drink coffee,&quot; but Japanese says &quot;I, coffee, drink.&quot; When you hear を, the verb is coming next. Also, the topic (わたしは) is often dropped when it&#x27;s obvious who&#x27;s doing the action.
+Real Japanese (TV food show presenter): きょうは おいしい ケーキを たべます。 = Today, we&#x27;re going to eat a delicious cake.
+New words: いっしょに (together), みます (to watch / see (polite)), たべます (to eat (polite)), のみます (to drink (polite))</description>
+      <itunes:summary>Pattern: AはBをCます (A wa B o C-masu) = A Cs B (A does the action C to the thing B)
+Topic: inviting a friend out
+Tip: The verb always comes LAST, like です. English says &quot;I drink coffee,&quot; but Japanese says &quot;I, coffee, drink.&quot; When you hear を, the verb is coming next. Also, the topic (わたしは) is often dropped when it&#x27;s obvious who&#x27;s doing the action.
+Real Japanese (TV food show presenter): きょうは おいしい ケーキを たべます。 = Today, we&#x27;re going to eat a delicious cake.
+New words: いっしょに (together), みます (to watch / see (polite)), たべます (to eat (polite)), のみます (to drink (polite))</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-02_ep015.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-02_ep015.mp3" length="4958846" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-02-15</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>612</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#14 れいぞうこに 何が ありますか — What&#x27;s in the Fridge?</title>
+      <description>Pattern: AにBがあります (A ni B ga arimasu) = There is B in A
+Topic: cooking dinner
+Tip: に goes on the PLACE, like a pin on a map, and が goes on the THING. Japanese says the place first and the verb last: れいぞうこに やさいが あります, not やさいに れいぞうこが. For people and animals, use います instead of あります.
+Real Japanese (local news line): 駅の近くに新しい病院があります。 = There is a new hospital near the station.
+New words: ばんごはん (dinner), やさい (vegetables), れいぞうこ (refrigerator), にく (meat), だいどころ (kitchen), たまご (egg)</description>
+      <itunes:summary>Pattern: AにBがあります (A ni B ga arimasu) = There is B in A
+Topic: cooking dinner
+Tip: に goes on the PLACE, like a pin on a map, and が goes on the THING. Japanese says the place first and the verb last: れいぞうこに やさいが あります, not やさいに れいぞうこが. For people and animals, use います instead of あります.
+Real Japanese (local news line): 駅の近くに新しい病院があります。 = There is a new hospital near the station.
+New words: ばんごはん (dinner), やさい (vegetables), れいぞうこ (refrigerator), にく (meat), だいどころ (kitchen), たまご (egg)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-12-01_ep014.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-12-01_ep014.mp3" length="4738743" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-12-01-14</guid>
+      <pubDate>Tue, 01 Dec 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>584</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#13 でんしゃ — On the Train: There&#x27;s a Cat!</title>
+      <description>Pattern: Aが あります／Bが います (A ga arimasu / B ga imasu) = There is A / I have A (things) — There is B / I have B (people and animals)
+Topic: riding the train
+Tip: Don&#x27;t use あります for animals or people: 「ねこが あります」 makes the cat sound like an object. Memory trick: if it could walk away from you, use います. If it stays where you put it, use あります.
+Real Japanese (supermarket / bakery loudspeaker announcement): ほんじつは おいしい パンが あります。 = Today, we have delicious bread.
+New words: でんしゃ (train), せき (seat), やま (mountain), ねこ (cat), いぬ (dog), あります／います (there is / have (things / living beings))</description>
+      <itunes:summary>Pattern: Aが あります／Bが います (A ga arimasu / B ga imasu) = There is A / I have A (things) — There is B / I have B (people and animals)
+Topic: riding the train
+Tip: Don&#x27;t use あります for animals or people: 「ねこが あります」 makes the cat sound like an object. Memory trick: if it could walk away from you, use います. If it stays where you put it, use あります.
+Real Japanese (supermarket / bakery loudspeaker announcement): ほんじつは おいしい パンが あります。 = Today, we have delicious bread.
+New words: でんしゃ (train), せき (seat), やま (mountain), ねこ (cat), いぬ (dog), あります／います (there is / have (things / living beings))</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-30_ep013.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-30_ep013.mp3" length="4711594" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-30-13</guid>
+      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>588</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#12 とても いそがしいです — Very Busy, Not Very Hard</title>
+      <description>Pattern: とても [adj] です。／ あまり [adj-negative] です。 (totemo [adj] desu / amari [adj-negative] desu) = It&#x27;s very [adj]. / It&#x27;s not very [adj].
+Topic: small talk at work or school
+Tip: あまり is a magnet for negatives: it always pairs with a negative ending (くないです / じゃないです). Never say あまり with a positive adjective like あまり あついです. When you hear あまり, expect a negative to come.
+Real Japanese (weather report): あしたの とうきょうは あまり さむくないでしょう。 = Tomorrow in Tokyo, it probably won&#x27;t be very cold.
+New words: とても (very), あまり (not very (used with a negative)), しごと (work, job), いそがしい (busy), むずかしい (difficult)</description>
+      <itunes:summary>Pattern: とても [adj] です。／ あまり [adj-negative] です。 (totemo [adj] desu / amari [adj-negative] desu) = It&#x27;s very [adj]. / It&#x27;s not very [adj].
+Topic: small talk at work or school
+Tip: あまり is a magnet for negatives: it always pairs with a negative ending (くないです / じゃないです). Never say あまり with a positive adjective like あまり あついです. When you hear あまり, expect a negative to come.
+Real Japanese (weather report): あしたの とうきょうは あまり さむくないでしょう。 = Tomorrow in Tokyo, it probably won&#x27;t be very cold.
+New words: とても (very), あまり (not very (used with a negative)), しごと (work, job), いそがしい (busy), むずかしい (difficult)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-29_ep012.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-29_ep012.mp3" length="5189894" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-29-12</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>642</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#11 たのしい しゅみ — A Fun Hobby</title>
+      <description>Pattern: A N ／ B な N (A N / B na N) = an A N / a B N (the adjective comes before the noun, just like in English)
+Topic: hobbies
+Tip: Never put な after an い-adjective: it&#x27;s あつい コーヒー, not あついな コーヒー. Memory trick: い-adjectives stand on their own; な-adjectives need な to hold the noun&#x27;s hand. And な only appears in front of a noun. Before です, it&#x27;s just しずかです.
+Real Japanese (morning weather report): きょうの とうきょうは さむい あさです。 = Tokyo is having a cold morning today.
+New words: しゅみ (hobby), りょうり (cooking), たのしい (fun, enjoyable)</description>
+      <itunes:summary>Pattern: A N ／ B な N (A N / B na N) = an A N / a B N (the adjective comes before the noun, just like in English)
+Topic: hobbies
+Tip: Never put な after an い-adjective: it&#x27;s あつい コーヒー, not あついな コーヒー. Memory trick: い-adjectives stand on their own; な-adjectives need な to hold the noun&#x27;s hand. And な only appears in front of a noun. Before です, it&#x27;s just しずかです.
+Real Japanese (morning weather report): きょうの とうきょうは さむい あさです。 = Tokyo is having a cold morning today.
+New words: しゅみ (hobby), りょうり (cooking), たのしい (fun, enjoyable)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-28_ep011.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-28_ep011.mp3" length="5319865" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-28-11</guid>
+      <pubDate>Sat, 28 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>657</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#10 けんの かぞく — Ken&#x27;s Family</title>
+      <description>Pattern: AはBです／AはBじゃないです (A wa B desu / A wa B ja nai desu) = A is B / A isn&#x27;t B (B = a na-adjective)
+Topic: family
+Tip: きれい ends in an い sound, but it&#x27;s a な-adjective, so its negative is きれいじゃないです, never きれいくないです. A memory trick: な-adjectives act like nouns (add です or じゃないです), and い-adjectives change their own ending (〜くないです).
+Real Japanese (TV weather forecast): 明日の天気は不安定です。 = Tomorrow&#x27;s weather will be unstable.
+New words: かぞく (family), おかあさん (mother), おとうさん (father), げんき (healthy, energetic, doing well (な-adj)), しずか (quiet (な-adj)), きれい (pretty; clean (な-adj))</description>
+      <itunes:summary>Pattern: AはBです／AはBじゃないです (A wa B desu / A wa B ja nai desu) = A is B / A isn&#x27;t B (B = a na-adjective)
+Topic: family
+Tip: きれい ends in an い sound, but it&#x27;s a な-adjective, so its negative is きれいじゃないです, never きれいくないです. A memory trick: な-adjectives act like nouns (add です or じゃないです), and い-adjectives change their own ending (〜くないです).
+Real Japanese (TV weather forecast): 明日の天気は不安定です。 = Tomorrow&#x27;s weather will be unstable.
+New words: かぞく (family), おかあさん (mother), おとうさん (father), げんき (healthy, energetic, doing well (な-adj)), しずか (quiet (な-adj)), きれい (pretty; clean (な-adj))</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-27_ep010.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-27_ep010.mp3" length="5280725" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-27-10</guid>
+      <pubDate>Fri, 27 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>648</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#9 コンビニ — At the Convenience Store: It&#x27;s Not Expensive!</title>
+      <description>Pattern: AはBくないです (A wa B-kunai desu) = A is not B
+Topic: at the convenience store
+Tip: Don&#x27;t put じゃないです after an い-adjective (たかいじゃないです is wrong). Nouns take じゃない; い-adjectives swap their final い for くない: たかい → たかくないです. Exception: いい (good) → よくないです.
+Real Japanese (TV weather report): あしたの東京はあつくないです。 = It won&#x27;t be hot in Tokyo tomorrow.
+New words: コンビニ (convenience store), おにぎり (rice ball), おいしい (delicious, tasty), あつい (hot), つめたい (cold (to the touch))</description>
+      <itunes:summary>Pattern: AはBくないです (A wa B-kunai desu) = A is not B
+Topic: at the convenience store
+Tip: Don&#x27;t put じゃないです after an い-adjective (たかいじゃないです is wrong). Nouns take じゃない; い-adjectives swap their final い for くない: たかい → たかくないです. Exception: いい (good) → よくないです.
+Real Japanese (TV weather report): あしたの東京はあつくないです。 = It won&#x27;t be hot in Tokyo tomorrow.
+New words: コンビニ (convenience store), おにぎり (rice ball), おいしい (delicious, tasty), あつい (hot), つめたい (cold (to the touch))</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-26_ep009.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-26_ep009.mp3" length="5225518" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-26-9</guid>
+      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>647</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#8 この シャツは かわいいです — This Shirt Is Cute! (Shopping and Prices)</title>
+      <description>Pattern: AはBです（B＝い形容詞） (A wa B desu (B = an i-adjective)) = A is B (B = a describing word like cute, expensive, cheap)
+Topic: shopping for clothes and asking prices
+Tip: The final い is part of an い-adjective, so never drop it: たかいです, not たかです. Think of い as the adjective&#x27;s little tail that always stays on. Also remember word order: the describing word comes first and です always comes last.
+Real Japanese (TV weather report): あしたのとうきょうは、さむいです。 = Tomorrow, Tokyo will be cold. (Literally: As for tomorrow&#x27;s Tokyo, it is cold.)
+New words: シャツ (shirt), いくら (how much (price)), えん (yen), たかい (expensive), やすい (cheap), かわいい (cute)</description>
+      <itunes:summary>Pattern: AはBです（B＝い形容詞） (A wa B desu (B = an i-adjective)) = A is B (B = a describing word like cute, expensive, cheap)
+Topic: shopping for clothes and asking prices
+Tip: The final い is part of an い-adjective, so never drop it: たかいです, not たかです. Think of い as the adjective&#x27;s little tail that always stays on. Also remember word order: the describing word comes first and です always comes last.
+Real Japanese (TV weather report): あしたのとうきょうは、さむいです。 = Tomorrow, Tokyo will be cold. (Literally: As for tomorrow&#x27;s Tokyo, it is cold.)
+New words: シャツ (shirt), いくら (how much (price)), えん (yen), たかい (expensive), やすい (cheap), かわいい (cute)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-25_ep008.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-25_ep008.mp3" length="4607808" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-25-8</guid>
+      <pubDate>Wed, 25 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>571</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#7 しゅうまつの よてい — Weekend Plans — &quot;Me Too!&quot; with も</title>
+      <description>Pattern: AもBです (A mo B desu) = A is also B / A is B, too
+Topic: weekend plans
+Tip: も replaces は. Don&#x27;t say both (no &#x27;わたしはも&#x27;). Think of も as a &#x27;me-too&#x27; sticker you put on the new topic, and the rest of the sentence repeats what was already said.
+Real Japanese (TV weather report): あしたの東京も雨です。 = Tomorrow, Tokyo will have rain too.
+New words: しゅうまつ (weekend), やすみ (day off / holiday), よてい (plan / schedule), えいが (movie), どようび (Saturday), にちようび (Sunday)</description>
+      <itunes:summary>Pattern: AもBです (A mo B desu) = A is also B / A is B, too
+Topic: weekend plans
+Tip: も replaces は. Don&#x27;t say both (no &#x27;わたしはも&#x27;). Think of も as a &#x27;me-too&#x27; sticker you put on the new topic, and the rest of the sentence repeats what was already said.
+Real Japanese (TV weather report): あしたの東京も雨です。 = Tomorrow, Tokyo will have rain too.
+New words: しゅうまつ (weekend), やすみ (day off / holiday), よてい (plan / schedule), えいが (movie), どようび (Saturday), にちようび (Sunday)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-24_ep007.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-24_ep007.mp3" length="5123754" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-24-7</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>641</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#6 えきで しつもん — Where Is the Toilet? Asking Questions at the Station</title>
+      <description>Pattern: Aは なん／どこ／だれ ですか (A wa nan / doko / dare desu ka) = What / where / who is A?
+Topic: asking for directions at a station
+Tip: Don&#x27;t move the question word to the front like in English. Put it right where the answer will go: トイレはどこですか → トイレはあれです. Also, &quot;what&quot; is なに, but before です it becomes なん: say なんですか, never なにですか.
+Real Japanese (TV quiz show host): では、もんだいです。このどうぶつはなんですか。 = Okay, here&#x27;s the question. What is this animal?
+New words: えき (station), トイレ (toilet / restroom), でぐち (exit), どこ (where), 何 (what), だれ (who)</description>
+      <itunes:summary>Pattern: Aは なん／どこ／だれ ですか (A wa nan / doko / dare desu ka) = What / where / who is A?
+Topic: asking for directions at a station
+Tip: Don&#x27;t move the question word to the front like in English. Put it right where the answer will go: トイレはどこですか → トイレはあれです. Also, &quot;what&quot; is なに, but before です it becomes なん: say なんですか, never なにですか.
+Real Japanese (TV quiz show host): では、もんだいです。このどうぶつはなんですか。 = Okay, here&#x27;s the question. What is this animal?
+New words: えき (station), トイレ (toilet / restroom), でぐち (exit), どこ (where), 何 (what), だれ (who)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-23_ep006.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-23_ep006.mp3" length="4750681" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-23-6</guid>
+      <pubDate>Mon, 23 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>588</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#5 これは あさごはんです — This Is My Breakfast</title>
+      <description>Pattern: これはAです／このAはBです (kore wa A desu / kono A wa B desu) = This is A / This A is B
+Topic: morning routine
+Tip: これ／それ／あれ stand alone, but この／その／あの always need a noun right after them. Never say これパン. Say このパン, or これはパンです. Memory trick: the の in この is like the linker の, and it always needs a noun after it.
+Real Japanese (store announcement): このケーキは、本日のおすすめです。 = This cake is today&#x27;s recommendation.
+New words: それ (that (near the listener)), あれ (that (over there)), この (this (+ noun)), あさごはん (breakfast), パン (bread), かさ (umbrella)</description>
+      <itunes:summary>Pattern: これはAです／このAはBです (kore wa A desu / kono A wa B desu) = This is A / This A is B
+Topic: morning routine
+Tip: これ／それ／あれ stand alone, but この／その／あの always need a noun right after them. Never say これパン. Say このパン, or これはパンです. Memory trick: the の in この is like the linker の, and it always needs a noun after it.
+Real Japanese (store announcement): このケーキは、本日のおすすめです。 = This cake is today&#x27;s recommendation.
+New words: それ (that (near the listener)), あれ (that (over there)), この (this (+ noun)), あさごはん (breakfast), パン (bread), かさ (umbrella)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-22_ep005.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-22_ep005.mp3" length="5340292" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-22-5</guid>
+      <pubDate>Sun, 22 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>662</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#4 私の コーヒーですか — Whose Coffee Is This?</title>
+      <description>Pattern: AのB (A no B) = A&#x27;s B / the B of A
+Topic: at a restaurant
+Tip: Owner first, always. の works like English apostrophe-s: whatever comes before の owns or describes whatever comes after it. けんのケーキ is Ken&#x27;s cake. Flip it to ケーキのけん and you&#x27;ve said &#x27;the cake&#x27;s Ken&#x27;. When English uses &#x27;of&#x27; (the menu of the restaurant), turn it around in Japanese: みせのメニュー.
+Real Japanese (TV weather report): あしたのとうきょうのてんきです。 = Here is tomorrow&#x27;s weather for Tokyo. (Literally: It&#x27;s tomorrow&#x27;s Tokyo&#x27;s weather.)
+New words: ともだち (friend), みせ (shop / restaurant), メニュー (menu), ケーキ (cake)</description>
+      <itunes:summary>Pattern: AのB (A no B) = A&#x27;s B / the B of A
+Topic: at a restaurant
+Tip: Owner first, always. の works like English apostrophe-s: whatever comes before の owns or describes whatever comes after it. けんのケーキ is Ken&#x27;s cake. Flip it to ケーキのけん and you&#x27;ve said &#x27;the cake&#x27;s Ken&#x27;. When English uses &#x27;of&#x27; (the menu of the restaurant), turn it around in Japanese: みせのメニュー.
+Real Japanese (TV weather report): あしたのとうきょうのてんきです。 = Here is tomorrow&#x27;s weather for Tokyo. (Literally: It&#x27;s tomorrow&#x27;s Tokyo&#x27;s weather.)
+New words: ともだち (friend), みせ (shop / restaurant), メニュー (menu), ケーキ (cake)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-21_ep004.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-21_ep004.mp3" length="5422006" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-21-4</guid>
+      <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>669</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#3 学生じゃないです — I&#x27;m Not a Student</title>
+      <description>Pattern: AはBじゃないです (A wa B ja nai desu) = A is not B
+Topic: self-introductions
+Tip: The negative ending じゃないです replaces です. It doesn&#x27;t come after it, so never say &quot;desu ja nai desu.&quot; And because &quot;not&quot; comes at the very end in Japanese, always listen to the last word to know whether a sentence is yes or no.
+Real Japanese (TV weather report): あしたは雨じゃないです。 = Tomorrow, it won&#x27;t be rain.
+New words: 学生 (student), せんせい (teacher), かいしゃいん (office worker / company employee), 日本人 (Japanese person), アメリカ人 (American (person))</description>
+      <itunes:summary>Pattern: AはBじゃないです (A wa B ja nai desu) = A is not B
+Topic: self-introductions
+Tip: The negative ending じゃないです replaces です. It doesn&#x27;t come after it, so never say &quot;desu ja nai desu.&quot; And because &quot;not&quot; comes at the very end in Japanese, always listen to the last word to know whether a sentence is yes or no.
+Real Japanese (TV weather report): あしたは雨じゃないです。 = Tomorrow, it won&#x27;t be rain.
+New words: 学生 (student), せんせい (teacher), かいしゃいん (office worker / company employee), 日本人 (Japanese person), アメリカ人 (American (person))</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-20_ep003.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-20_ep003.mp3" length="4799707" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-20-3</guid>
+      <pubDate>Fri, 20 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>592</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#2 今日は あめですか。 — Is it rainy today?</title>
+      <description>Pattern: AはBですか (A wa B desu ka) = Is A B?
+Topic: the weather today
+Tip: か is a question mark you can hear. You don&#x27;t change the word order or add a separate word for &#x27;is&#x27;. Just take any AはBです sentence and put か at the end. To answer, start with はい (yes) or いいえ (no).
+Real Japanese (radio host asking the weather forecaster): では、しゅうまつは はれですか。 = So then, will the weekend be sunny?
+New words: 今日 (today), あした (tomorrow), あめ (rain), はれ (sunny weather), くもり (cloudy weather), いいえ (no)</description>
+      <itunes:summary>Pattern: AはBですか (A wa B desu ka) = Is A B?
+Topic: the weather today
+Tip: か is a question mark you can hear. You don&#x27;t change the word order or add a separate word for &#x27;is&#x27;. Just take any AはBです sentence and put か at the end. To answer, start with はい (yes) or いいえ (no).
+Real Japanese (radio host asking the weather forecaster): では、しゅうまつは はれですか。 = So then, will the weekend be sunny?
+New words: 今日 (today), あした (tomorrow), あめ (rain), はれ (sunny weather), くもり (cloudy weather), いいえ (no)</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-19_ep002.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-19_ep002.mp3" length="4500992" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-19-2</guid>
+      <pubDate>Thu, 19 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>549</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>#1 私はコーヒーです — I&#x27;ll Have Coffee</title>
+      <description>Pattern: AはBです (A wa B desu) = A is B (literally: as for A, B is it)
+Topic: ordering coffee at a café
+Tip: は (wa) means &quot;as for&quot; and marks the topic. It doesn&#x27;t mean &quot;equals.&quot; So 私はコーヒーです (watashi wa koohii desu) means &quot;As for me, coffee,&quot; which is how you say &quot;I&#x27;ll have coffee.&quot; It does not mean &quot;I am coffee.&quot; Memory trick: です (desu) is like a full stop. It always comes last and closes the sentence.
+Real Japanese (TV weather report): 今日、東京は晴れです。 = Today, it&#x27;s sunny in Tokyo. (literally: today, as for Tokyo, it&#x27;s sunny)
+New words: 私 (I, me), コーヒー (coffee), おちゃ (tea (green tea)), これ (this (thing near me))</description>
+      <itunes:summary>Pattern: AはBです (A wa B desu) = A is B (literally: as for A, B is it)
+Topic: ordering coffee at a café
+Tip: は (wa) means &quot;as for&quot; and marks the topic. It doesn&#x27;t mean &quot;equals.&quot; So 私はコーヒーです (watashi wa koohii desu) means &quot;As for me, coffee,&quot; which is how you say &quot;I&#x27;ll have coffee.&quot; It does not mean &quot;I am coffee.&quot; Memory trick: です (desu) is like a full stop. It always comes last and closes the sentence.
+Real Japanese (TV weather report): 今日、東京は晴れです。 = Today, it&#x27;s sunny in Tokyo. (literally: today, as for Tokyo, it&#x27;s sunny)
+New words: 私 (I, me), コーヒー (coffee), おちゃ (tea (green tea)), これ (this (thing near me))</itunes:summary>
+      <link>https://granolamatt.github.io/japanese-patterns-daily/transcripts/2026-11-18_ep001.html</link>
+      <enclosure url="https://granolamatt.github.io/japanese-patterns-daily/audio/2026-11-18_ep001.mp3" length="4285534" type="audio/mpeg"/>
+      <guid isPermaLink="false">jpd-2026-11-18-1</guid>
+      <pubDate>Wed, 18 Nov 2026 06:00:00 +0000</pubDate>
+      <itunes:duration>519</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
